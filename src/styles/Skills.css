@@ -1,0 +1,89 @@
+.skills {
+  width: 100%;
+  padding: 70px 10%;
+  box-sizing: border-box;
+  background-color: rgb(8, 37, 54);
+}
+
+.skills h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #fff; 
+  margin-bottom: 40px;
+  position: relative;
+  width: fit-content;
+}
+
+.skills h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 50%;
+  height: 3px;
+  background: #00aaff; 
+  border-radius: 3px;
+}
+
+
+.skills h2 {
+  font-size: 28px;
+  margin: 25px 0 15px;
+  color: #cfd8df; 
+}
+
+.skills > div > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card-skill {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.25s ease;
+  border: 1px solid #1e4f68; 
+}
+
+.card-skill:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+}
+
+
+.name-skill {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #0e0d0d;
+}
+
+
+.level-skill {
+  font-size: 14px;
+  color: #e8f1ff;
+  margin-top: 4px;
+  background: #1b5272;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+
+@media (max-width: 768px) {
+  .skills h1 {
+    font-size: 32px;
+  }
+  
+  .skills h2 {
+    font-size: 22px;
+  }
+
+  .card-skill {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,95 @@
+.projects {
+  width: 100%;
+  padding: 70px 10%;
+  box-sizing: border-box;
+  background: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.projects h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+  position: relative;
+  width: fit-content;
+}
+
+.projects h1::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60%;
+  height: 3px;
+  background: #007bff;
+  border-radius: 2px;
+}
+
+.content-projects {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.card-projects {
+  width: 300px; /* حجم ثابت للبطاقات */
+  height: 400px; /* ارتفاع ثابت */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px #000000;
+  overflow: hidden;
+  background-color: #ffffff;
+  flex-shrink: 0; /* منع الكارد من التضييق */
+}
+
+.card-projects img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* الصورة تغطي نفس المساحة بدون تشويه */
+}
+
+.card-projects .name {
+  color: rgb(11, 40, 66);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.card-projects div span {
+  color: rgb(135, 70, 13);
+  font-weight: 500;
+}
+
+.card-projects a {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 10px;
+  letter-spacing: 2px;
+  box-shadow: 0px 0px 5px #09315c;
+  margin-bottom: 15px;
+  background-color: #09315ccf;
+}
+
+/* Media Queries لتجاوب بسيط على الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .projects {
+    padding: 50px 5%;
+  }
+
+  .projects h1 {
+    font-size: 32px;
+  }
+
+  .content-projects {
+    justify-content: center; /* مركزي الكاردات على الشاشات الصغيرة */
+  }
+}
